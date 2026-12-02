@@ -59,14 +59,6 @@ Encrypted Python client-server tool built in a controlled lab to study C2 channe
 
 ---
 
-## 📊 GitHub Stats
-
-![Kartik's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kartik-Kh&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kartik-Kh&layout=compact&theme=radical)
-
----
-
 ## 📜 Certifications
 - Google Cloud Fundamentals: Core Infrastructure — Coursera / Google Cloud
 - Create ML Models with BigQuery ML — Google Cloud Skills Boost
